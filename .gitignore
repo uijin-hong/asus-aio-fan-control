@@ -1,0 +1,21 @@
+# Vendor/dependency binaries and local runtime data are never published.
+*.dll
+*.exe
+*.sys
+*.zip
+*.7z
+*.cab
+*.msi
+*.bin
+*.pdb
+*.log
+*.tmp
+policy.local.json
+state/
+backups/
+vendor/
+.env
+.env.*
+*.key
+*.pem
+*.pfx

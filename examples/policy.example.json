@@ -1,0 +1,6 @@
+{
+  "HidSharpPath": "C:\\Path\\To\\HidSharp.dll",
+  "EmbeddedChannel": 1,
+  "ChannelMappingConfirmed": false,
+  "UseGpu": true
+}
