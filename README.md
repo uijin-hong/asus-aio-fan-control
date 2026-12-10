@@ -1,4 +1,4 @@
-# ASUS AIO Fan Control
+# ASUS RYUJIN Controller
 
 Windows PowerShell tools for the **first-generation ASUS ROG RYUJIN**, USB **`0B05:18AE`**, observed firmware **`AURJ0-S452-0205`**.
 
